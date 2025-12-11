@@ -1,0 +1,26 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Java / build
+**/target/
+*.class
+*.jar
+
+# IDE
+/.idea/
+/.vscode/
+*.iml
+backend/.metadata/
+backend/.metadata/**
+/.backend
+/.project
+/.classpath
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+
+# env
+.env
