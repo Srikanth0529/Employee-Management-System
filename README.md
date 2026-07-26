@@ -20,12 +20,10 @@ A full-stack Employee Management System built using <b>Java Spring Boot</b>, <b>
 ## ✨ Features
 
 - 🔐 Secure Login Authentication
-- 🚫 No Registration Module
 - 👨‍💼 Employee Management Dashboard
 - ➕ Add New Employee
 - ✏️ Update Employee Details
 - ❌ Delete Employee
-- 🔍 Search Employee by ID
 - 📋 View All Employees
 - 📱 Responsive UI using Bootstrap
 - 🔗 REST API Communication
