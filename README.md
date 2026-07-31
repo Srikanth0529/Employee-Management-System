@@ -31,7 +31,7 @@ A full-stack Employee Management System built using <b>Java Spring Boot</b>, <b>
 - 🔗 REST API Communication
 - 💾 MySQL Database Integration
 
-## 📖 Project Overview
+## 📖 Project Overview 
 
 The Employee Management System is a full-stack web application developed to manage employee records efficiently. It provides a secure login system that allows authenticated users to access the application and perform CRUD (Create, Read, Update, Delete) operations on employee data.
 
